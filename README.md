@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi there! I’m restarting my career after a break and diving into the exciting world of AI & Data Science!<br>💻 Currently learning Python 🐍, Machine Learning 🤖, and Data Analytics 📊.<br>🚀 I’m passionate about exploring data-driven insights and eager to take on entry-level analyst roles or freelance projects to gain hands-on experience.<br>💡 Always learning, experimenting, and growing every day!
+👋 Hi there! Upskilling and diving into the exciting world of AI & Data Science!<br>💻 Currently learning Python 🐍, Machine Learning 🤖, and Data Analytics 📊.<br>🚀 I’m passionate about exploring data-driven insights and eager to take on freelance projects to gain hands-on experience.<br>💡 Always learning, experimenting, and growing every day!
 
 
 ## 🌐 Socials:
